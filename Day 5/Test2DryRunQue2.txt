@@ -1,0 +1,16 @@
+array = {6, 14, 23, 39, 47, 55, 72}
+target = 23
+
+Step    Left    Right   Mid     Value at Mid    Decision
+1       0       6       3       39              23<39 -> right = mid-1
+2       0       2       1       14              23>14 -> left = mid + 1
+3       2       2       2       23              23 == 2 -> target found
+
+found at index = 2
+total steps for binary search = 3
+total steps if linear search was used instead = 3
+
+due to time complexity binary search(O(log n)) is faster than linear search (O(1)).
+
+but for this specific case linear search would take less time cause its just comparing 
+from starting while binary search have extra calculations though the number of steps is same.

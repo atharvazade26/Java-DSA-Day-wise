@@ -1,0 +1,17 @@
+
+array = {14, 52, 7, 38, 21, 63, 45}
+target = 63
+
+Step    Index   Value Checked   Match
+1       0       14              No
+2       1       52              No
+3       2       7               No
+4       3       38              No
+5       4       21              No
+6       5       63              Yes
+
+found at index = 5
+total steps taken = 6
+This is average case because it is in the array and neither at any of the extreme indexes(0 or last index = 7).
+
+

@@ -1,0 +1,37 @@
+array = {4, 9, 15, 23, 38, 52, 67}
+
+target = 52
+
+left = 0
+right = 6
+mid = (left + right)/2 = 3
+
+
+"Step 1
+Left = 0
+Right = 6
+Mid = 3
+Mid Value = 23"
+
+array[mid] != target
+array[mid] < target
+reuslt == -1
+
+------------------------------
+
+left = mid +1 = 4
+right = 6
+mid = (left + right)/2 = 5
+
+
+"Step 2
+Left = 4
+Right = 6
+Mid = 5
+Mid Value = 52"
+
+array[mid] == target 
+result = mid != -1
+
+"Target = 52 found at index = 5"
+Total Steps = 2

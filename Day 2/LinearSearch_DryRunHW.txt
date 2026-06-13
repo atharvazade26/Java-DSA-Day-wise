@@ -1,0 +1,65 @@
+array = {4, 9, 15, 23, 38, 52, 67}
+
+target = 38
+boolean found = false
+
+0 -> i -> 6
+i = 0 -> 4 != target(38)
+-> "Index = 0 Value = 4"
+
+i = 1 -> 9 != 38
+-> "Index = 1 Value = 9"
+
+i = 2 -> 15 != 38
+-> "Index = 2 Value = 15"
+
+i = 3 -> 23 != 38
+-> "Index = 3 Value = 23"
+
+i = 4 -> 38 == 38
+-> "Index = 4 Value = 38"
+ -> found = true
+-> print "Target 38 found at index = 4"
+steps required = 5
+
+------------------------------------------
+
+target = 70
+boolean found = false
+
+0 -> i -> 6
+i = 0 -> 4 != target(70) 
+-> "Index = 0 Value = 4"
+
+i = 1 -> 9 != 70
+-> "Index = 1 Value = 9"
+
+i = 2 -> 15 != 70
+-> "Index = 2 Value = 15"
+
+i = 3 -> 23 != 70
+-> "Index = 3 Value = 23"
+
+i = 4 -> 38 != 70
+-> "Index = 4 Value = 38"
+
+i = 5 -> 52 != 70
+-> "Index = 5 Value = 52"
+
+i = 6 -> 67 != 70
+-> "Index = 6 Value = 67"
+-> target not found
+-> !found = true
+-> "Target = 70 not found in the array {4, 9, 15, 23, 38, 52, 67}"
+
+--------------------------------------------------------------------
+
+target = 4
+boolean found = false
+
+0 -> i -> 6
+i = 0 -> 4 == target(4) 
+-> "Index = 0 Value = 4"
+-> found = true
+-> "Target 4 found at index = 0"
+steps required = 1
